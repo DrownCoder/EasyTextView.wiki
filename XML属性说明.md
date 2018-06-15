@@ -22,3 +22,6 @@
 ### 11.textLeftSize|textLeftSize
 左边文字的大小|右边文字的大小  
 >**注意：** 设置中间iconfont的大小用textsize属性即可，如果没有设置左右文字的大小，则左右文字的大小同textsize的大小。
+### 12. textLeftStyle|textCenterStyle|textRightStyle
+左边文字样式，中间文字样式，右边文字样式
+>支持bold和italic
