@@ -25,3 +25,7 @@
 ### 12. textLeftStyle|textCenterStyle|textRightStyle
 左边文字样式，中间文字样式，右边文字样式
 >支持bold和italic
+### 13. autoMaxHeight
+boolean型，当为true时，重写onMeasure方法，计算高度  
+>修复左右文字大小大于中间文字大小高度不准问题  
+>修复英文由于基线导致展示不全问题
