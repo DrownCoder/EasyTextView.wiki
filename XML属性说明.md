@@ -29,3 +29,8 @@
 boolean型，当为true时，重写onMeasure方法，计算高度  
 >修复左右文字大小大于中间文字大小高度不准问题  
 >修复英文由于基线导致展示不全问题
+### 14.gradientOrientation
+渐变方向，枚举类型
+>top_bottom/tp_bl/right_left/br_tl/bottom_top/bl_tr/left_right/tl_br
+### 15.startSolid/centerSolid/endSolid
+渐变的起始颜色/中间颜色/末尾颜色，其中**中间颜色不是必须**
