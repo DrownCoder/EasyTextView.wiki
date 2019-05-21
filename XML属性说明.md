@@ -2,7 +2,7 @@
 参考Android源码中GradientDrawable的属性，RECTANGLE对应0（默认值），OVAL对应1，LINE对应2.
 ### 2.totalRadius
 一起设置四个角的圆角大小
-### 3.radiusTopLeft，radiusBottomLeft，radiusTopRight，radiusBottomRight
+### 3.topLeft，topRight，bottomLeft，bottomRight
 分别设置四个角的圆角大小
 ### 4.strokeColor
 边框线的颜色
